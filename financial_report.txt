@@ -1,0 +1,13 @@
+============================================================
+FITNESS CLUB FINANCIAL REPORT
+Generated: 2026-02-07 11:10:13
+============================================================
+
+Total Active Members: 1
+Estimated Monthly Revenue: $200
+
+Basic Members: 0 ($0)
+Premium Members: 0 ($0)
+Vip Members: 1 ($200)
+
+============================================================
